@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniela Valério | Cognitive Neuroscientist</title>
+  <meta name="description" content="Daniela Valério — Cognitive Neuroscientist and Postdoctoral Researcher at NeuroSpin (UNICOG Lab, INSERM/CEA, Paris)." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter (sans-serif) & Merriweather (serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Merriweather', 'Georgia', 'serif'],
+          },
+          colors: {
+            ink: '#1e293b',       // slate-800
+            muted: '#475569',     // slate-600
+            subtle: '#64748b',    // slate-500
+            accent: '#1e3a5f',    // deep academic navy
+            surface: '#f8fafc',   // slate-50
+            borderline: '#e2e8f0' // slate-200
+          }
+        }
+      }
+    };
+  </script>
+</head>
+
+<body class="bg-white text-ink font-sans antialiased selection:bg-accent/10 selection:text-accent">
+
+  <!-- Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-borderline">
+    <div class="max-w-4xl mx-auto px-6 sm:px-8 h-16 flex items-center justify-between">
+      <a href="#about" class="font-serif font-bold text-base sm:text-lg text-ink tracking-tight hover:text-accent transition-colors">
+        Daniela Valério
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Main navigation" class="hidden sm:flex items-center gap-7 text-sm font-medium text-muted">
+        <a href="#about" class="hover:text-accent transition-colors">About</a>
+        <a href="#research" class="hover:text-accent transition-colors">Research</a>
+        <a href="#publications" class="hover:text-accent transition-colors">Publications</a>
+        <a href="#highlights" class="hover:text-accent transition-colors">Highlights</a>
+        <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" type="button" aria-label="Toggle navigation menu" class="sm:hidden p-2 rounded-lg text-muted hover:text-accent hover:bg-surface transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobile-menu" class="hidden sm:hidden border-t border-borderline bg-white px-6 py-4 space-y-3 text-sm font-medium text-muted">
+      <a href="#about" class="block hover:text-accent transition-colors">About</a>
+      <a href="#research" class="block hover:text-accent transition-colors">Research</a>
+      <a href="#publications" class="block hover:text-accent transition-colors">Publications</a>
+      <a href="#highlights" class="block hover:text-accent transition-colors">Highlights</a>
+      <a href="#contact" class="block hover:text-accent transition-colors">Contact</a>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6 sm:px-8">
+
+    <!-- 1. Hero / About Section -->
+    <section id="about" class="py-16 sm:py-24 border-b border-borderline">
+      <div class="flex flex-col-reverse md:flex-row items-center md:items-start justify-between gap-10 md:gap-12">
+
+        <!-- Text Content -->
+        <div class="flex-1 text-center md:text-left">
+          <h1 class="font-serif text-3xl sm:text-4xl font-bold text-ink tracking-tight leading-tight">
+            Daniela Valério
+          </h1>
+          <p class="mt-3 text-base sm:text-lg font-medium text-accent">
+            Cognitive Neuroscientist &nbsp;|&nbsp; Postdoctoral Researcher at NeuroSpin
+          </p>
+          <p class="mt-1 text-sm text-subtle">
+            UNICOG Lab, INSERM / CEA Saclay, Paris, France
+          </p>
+
+          <p class="mt-6 text-base leading-relaxed text-muted max-w-2xl">
+            I investigate how the human brain organizes abstract and concrete knowledge across perception, action, and symbolic cognition. Following my PhD at the ProAction Lab (University of Coimbra) on the neural architecture of manipulable objects, semantics, and action, my postdoctoral work at NeuroSpin with Prof. Stanislas Dehaene examines how the brain represents symbolic numbers, fractions, integers, and elementary mathematical concepts.
+          </p>
+
+          <!-- Action Links / Buttons -->
+          <div class="mt-8 flex flex-wrap items-center justify-center md:justify-start gap-3">
+            <!-- Primary CTA: Replace href with your hosted PDF file (e.g., CV-Daniela-Valerio.pdf) -->
+            <a href="CV-Daniela-Valerio.pdf" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-accent text-white text-sm font-medium hover:bg-ink transition-colors shadow-sm">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3M5 20h14a2 2 0 002-2V8l-6-6H5a2 2 0 00-2 2v14a2 2 0 002 2z" />
+              </svg>
+              Download CV
+            </a>
+
+            <a href="https://orcid.org/0000-0001-8062-5817" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-lg border border-borderline text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors">
+              ORCID
+            </a>
+
+            <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-lg border border-borderline text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors">
+              Google Scholar <span class="text-xs text-subtle">(h-index: 8)</span>
+            </a>
+
+            <a href="https://bsky.app" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-lg border border-borderline text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors">
+              Bluesky
+            </a>
+
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-lg border border-borderline text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors">
+              LinkedIn
+            </a>
+
+            <a href="mailto:your.email@cea.fr"
+               class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-lg border border-borderline text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors">
+              Email
+            </a>
+          </div>
+        </div>
+
+        <!-- Minimal Circular Headshot Placeholder -->
+        <div class="shrink-0">
+          <img
+            src="https://placehold.co/240x240/f1f5f9/1e3a5f?text=DV"
+            onerror="this.src='https://placehold.co/240x240/f1f5f9/1e3a5f?text=DV'"
+            alt="Daniela Valério headshot"
+            class="w-36 h-36 sm:w-44 sm:h-44 rounded-full object-cover border border-borderline shadow-sm"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Research Narrative -->
+    <section id="research" class="py-16 border-b border-borderline">
+      <h2 class="font-serif text-2xl font-bold text-ink tracking-tight">Research</h2>
+      <p class="mt-2 text-sm text-subtle">
+        Bridging concrete object knowledge and abstract mathematical thought using neuroimaging and behavioral methods.
+      </p>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Pillar 1 -->
+        <article class="p-6 rounded-xl bg-surface border border-borderline">
+          <span class="inline-block text-xs font-semibold uppercase tracking-wider text-accent">UNICOG · NeuroSpin</span>
+          <h3 class="mt-2 font-serif text-lg font-bold text-ink">
+            Mathematical &amp; Numerical Cognition
+          </h3>
+          <p class="mt-3 text-sm leading-relaxed text-muted">
+            Investigating how the human brain organizes symbolic numbers, fractions, integers, and elementary mathematical concepts—mapping the cortical semantic spaces and neural dynamics underlying quantitative reasoning.
+          </p>
+        </article>
+
+        <!-- Pillar 2 -->
+        <article class="p-6 rounded-xl bg-surface border border-borderline">
+          <span class="inline-block text-xs font-semibold uppercase tracking-wider text-accent">ProAction Lab · Coimbra</span>
+          <h3 class="mt-2 font-serif text-lg font-bold text-ink">
+            Objects, Action &amp; Semantic Architecture
+          </h3>
+          <p class="mt-3 text-sm leading-relaxed text-muted">
+            Examining the neural and behavioral dissociation of visual, functional, and manipulation properties of manipulable objects, revealing how object similarity shapes conceptual and tool-related representations.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Selected Publications -->
+    <section id="publications" class="py-16 border-b border-borderline">
+      <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2">
+        <h2 class="font-serif text-2xl font-bold text-ink tracking-tight">Selected Publications</h2>
+        <span class="text-xs text-subtle">*Corresponding author &nbsp;·&nbsp; †Equal contribution</span>
+      </div>
+
+      <ol class="mt-8 space-y-6">
+        <!-- Paper 1 -->
+        <li class="pb-6 border-b border-borderline/70">
+          <div class="flex flex-wrap items-center gap-2 mb-2">
+            <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-medium bg-accent/10 text-accent">Cell Reports</span>
+            <span class="text-xs font-medium text-subtle">2027</span>
+          </div>
+          <p class="text-sm sm:text-base leading-relaxed text-ink">
+            Debray, S.*†, Karami, A.*†, <strong class="font-semibold text-accent">Valério, D.</strong>, Cauté, M., Pallier, C., &amp; Dehaene, S.* (2027).
+            Cortical localization and dynamics of elementary mathematical concepts.
+            <em class="font-serif">Cell Reports</em>.
+          </p>
+        </li>
+
+        <!-- Paper 2 -->
+        <li class="pb-6 border-b border-borderline/70">
+          <div class="flex flex-wrap items-center gap-2 mb-2">
+            <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-medium bg-accent/10 text-accent">PLOS Biology</span>
+            <span class="text-xs font-medium text-subtle">2026</span>
+          </div>
+          <p class="text-sm sm:text-base leading-relaxed text-ink">
+            <strong class="font-semibold text-accent">Valério, D.*</strong>, Debray, S., Karami, A., Cauté, M., Gravel, N., &amp; Dehaene, S.* (2026).
+            A cortical semantic space integrates fractions and integers in the human brain.
+            <em class="font-serif">PLOS Biology</em>, 24(10): e3003820.
+          </p>
+        </li>
+
+        <!-- Paper 3 -->
+        <li class="pb-6 border-b border-borderline/70">
+          <div class="flex flex-wrap items-center gap-2 mb-2">
+            <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-medium bg-accent/10 text-accent">Comms Psychology</span>
+            <span class="text-xs font-medium text-subtle">2026</span>
+          </div>
+          <p class="text-sm sm:text-base leading-relaxed text-ink">
+            <strong class="font-semibold text-accent">Valério, D.</strong>, Peres, A., &amp; Almeida, J.* (2026).
+            Manipulable object processing reveals distinct neural and behavioral signatures for visual, functional, and manipulation properties.
+            <em class="font-serif">Communications Psychology</em>.
+          </p>
+        </li>
+
+        <!-- Paper 4 -->
+        <li class="pb-6 border-b border-borderline/70">
+          <div class="flex flex-wrap items-center gap-2 mb-2">
+            <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-medium bg-accent/10 text-accent">Imaging Neuroscience</span>
+            <span class="text-xs font-medium text-subtle">2025</span>
+          </div>
+          <p class="text-sm sm:text-base leading-relaxed text-ink">
+            <strong class="font-semibold text-accent">Valério, D.</strong>, Peres, A., Bergström, F., Seidel, P., &amp; Almeida, J.* (2025).
+            Neural and behavioral similarity-driven tuning curves for manipulable objects.
+            <em class="font-serif">Imaging Neuroscience</em>.
+          </p>
+        </li>
+
+        <!-- Paper 5 -->
+        <li>
+          <div class="flex flex-wrap items-center gap-2 mb-2">
+            <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-medium bg-accent/10 text-accent">Cortex</span>
+            <span class="text-xs font-medium text-subtle">2021</span>
+          </div>
+          <p class="text-sm sm:text-base leading-relaxed text-ink">
+            <strong class="font-semibold text-accent">Valério, D.</strong>, Santana, I., Sousa, A. de D., Schu, G., Leal, G., Martins, I. P., &amp; Almeida, J.* (2021).
+            Knowing how to do it or doing it? A double dissociation between tool-gesture production and tool-gesture knowledge.
+            <em class="font-serif">Cortex</em>, 141, 449–464.
+          </p>
+        </li>
+      </ol>
+
+      <p class="mt-8 text-sm text-muted bg-surface border border-borderline rounded-lg px-4 py-3">
+        15 peer-reviewed publications (h-index: 8). Full list available on
+        <a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer" class="font-medium text-accent underline underline-offset-2 hover:text-ink">Google Scholar</a>
+        and
+        <a href="https://orcid.org/0000-0001-8062-5817" target="_blank" rel="noopener noreferrer" class="font-medium text-accent underline underline-offset-2 hover:text-ink">ORCID</a>.
+      </p>
+    </section>
+
+    <!-- 4. Recent Highlights -->
+    <section id="highlights" class="py-16 border-b border-borderline">
+      <h2 class="font-serif text-2xl font-bold text-ink tracking-tight">Recent Highlights</h2>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Invited Talks -->
+        <div class="p-5 rounded-xl border border-borderline bg-white">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-accent">Invited Talks (2026)</h3>
+          <ul class="mt-3 space-y-3 text-sm leading-relaxed text-muted">
+            <li>
+              <strong class="text-ink font-medium">CIMeC</strong>, Rovereto, Italy — Per2Con group (PI: Manuela Piazza).
+            </li>
+            <li>
+              <strong class="text-ink font-medium">LaPsyDé (CNRS)</strong>, Paris, France (PI: André Knops).
+            </li>
+          </ul>
+        </div>
+
+        <!-- Awards & Distinctions -->
+        <div class="p-5 rounded-xl border border-borderline bg-white">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-accent">Awards &amp; Distinctions</h3>
+          <ul class="mt-3 space-y-3 text-sm leading-relaxed text-muted">
+            <li>
+              <strong class="text-ink font-medium">NI Distinguished Postdoctoral Fellow</strong>, Carnegie Mellon University (2023; declined to join NeuroSpin).
+            </li>
+            <li>
+              <strong class="text-ink font-medium">CAOs Abstract Award</strong>, Rovereto, Italy (2023).
+            </li>
+          </ul>
+        </div>
+
+        <!-- Selected Media -->
+        <div class="p-5 rounded-xl border border-borderline bg-white">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-accent">Selected Media</h3>
+          <ul class="mt-3 space-y-3 text-sm leading-relaxed text-muted">
+            <li>
+              <strong class="text-ink font-medium">Neuroscience News</strong> (2026) — &ldquo;How the brain maps every number.&rdquo;
+            </li>
+            <li>
+              <strong class="text-ink font-medium">Scienmag</strong> (2026) — Visual and functional object traits.
+            </li>
+            <li>
+              <strong class="text-ink font-medium">Observador</strong> (2023) — Research feature on brain strategies.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact / Footer -->
+    <footer id="contact" class="py-14">
+      <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-6">
+        <div>
+          <h2 class="font-serif text-lg font-bold text-ink">Contact</h2>
+          <p class="mt-2 text-sm text-muted">
+            UNICOG Lab, NeuroSpin, CEA Saclay, INSERM<br />
+            Paris, France
+          </p>
+          <p class="mt-3 text-sm text-subtle">
+            Available for research collaborations and invited talks.
+          </p>
+        </div>
+
+        <div class="sm:text-right space-y-2 text-sm text-muted">
+          <p>
+            <a href="mailto:your.email@cea.fr" class="text-accent font-medium hover:underline underline-offset-2">
+              your.email@cea.fr
+            </a>
+          </p>
+          <p class="text-xs text-subtle">
+            &copy; 2026 Daniela Valério.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Simple Mobile Navigation Toggle Script -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      // Close mobile menu when a link is clicked
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+    }
+  </script>
+</body>
+</html>
